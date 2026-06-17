@@ -1,0 +1,18 @@
+(Análisis de Casos Prácticos)
+# Análisis de Ejercicios 2, 3 y 4
+
+## Ejercicio 2: Errores sintácticos y efectos del código provisto
+
+* `p#normal`: Aplica tipografía Arial/Helvetica de 11px en negrita **únicamente** al párrafo que tenga el ID `normal`.
+* `*#destacado`: Intenta aplicar un borde azul sólido de 2px. En el HTML se aplica tanto a un `<p>` como a una `<table>`. **Comportamiento:** Como los IDs deben ser únicos por página, el uso repetido de `id="destacado"` rompe los estándares de validación W3C, aunque los navegadores antiguos solían aplicar el diseño a ambos.
+* `#distinto`: Aplica fondo celeste y letras rojas al último párrafo.
+
+## Ejercicio 3: Prioridades y Clases Múltiples
+* `p.quitar`: Hace que los párrafos de clase "quitar" sean rojos. Al aplicarse al `<h1>` (`<h1 class="quitar">`), **no sufrirá efecto** porque el selector está restringido estrictamente a etiquetas `<p>`.
+* `.importante`: Aplica un tamaño de letra grande (20px).
+* `<p class="quitar importante">`: Demuestra el uso de **clases múltiples**. El párrafo adoptará de manera combinada el color rojo de una clase y los 20px de tamaño de la otra.
+
+## Ejercicio 4: Comparativa de comportamiento en cascada
+* **Código de la izquierda:** El párrafo tiene un estilo en línea (`style="font-weight: normal;"`) que tiene máxima prioridad, anulando el `font-weight: bold` heredado o de clase. 
+El enlace dentro de la tabla tomará los estados de color (`gray`, `blue`, `fuchsia`) definidos globalmente.
+* **Código de la derecha:** Al aplicarse `class="contenido"` directamente sobre la etiqueta `<body>` , **toda la página** (párrafos, tablas y textos sueltos) heredarán un tamaño de 14px y texto en negrita por defecto, a menos que un selector más específico (como `p { color: black; font-size: 10px; }`) lo anule en cascada.

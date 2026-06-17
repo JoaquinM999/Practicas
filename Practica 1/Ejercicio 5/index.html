@@ -1,0 +1,28 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Frameset//EN" "http://www.w3.org/TR/html4/frameset.dtd">
+<html lang="es">
+<head>
+    <meta http-serif="Content-Type" content="text/html; charset=utf-8">
+    <title>Estructura de Marcos - Ejercitación 5</title>
+</head>
+
+<frameset rows="20%, 65%, 15%">
+    
+    <frameset cols="25%, 75%">
+        <frame src="logo.html" name="marco_logo" scrolling="no" noresize>
+        <frame src="encabezado.html" name="marco_encabezado" scrolling="no" noresize>
+    </frameset>
+
+    <frameset cols="25%, 75%">
+        <frame src="menu.html" name="marco_menu">
+        <frame src="principal.html" name="marco_principal">
+    </frameset>
+
+    <frame src="pie.html" name="marco_pie" scrolling="no" noresize>
+
+    <noframes>
+        <body>
+            <p>Su navegador no soporta marcos. Por favor actualícelo.</p>
+        </body>
+    </noframes>
+</frameset>
+</html>

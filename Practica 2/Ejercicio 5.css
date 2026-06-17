@@ -1,0 +1,40 @@
+/* 1. Los textos enfatizados (em) dentro de cualquier título (h1..h6) deben ser rojos */
+h1 em, h2 em, h3 em, h4 em, h5 em, h6 em {
+    color: red;
+}
+
+/* 2. Cualquier elemento con atributo "href" dentro de un párrafo, dentro de un bloque (div) debe ser negro */
+div p [href] {
+    color: black;
+}
+
+/* 3. Listas no ordenadas dentro del bloque ID "ultimo": texto amarillo. Si es enlace: azul */
+#ultimo ul {
+    color: yellow;
+}
+#ultimo ul a {
+    color: blue;
+}
+
+/* 4. Elementos ID "importante" dentro de un bloque verdes; pero si están dentro de un título, rojos */
+div #importante {
+    color: green;
+}
+h1 #importante, h2 #importante, h3 #importante, h4 #importante, h5 #importante, h6 #importante {
+    color: red;
+}
+
+/* 5. Todos los elementos h1 que especifiquen el atributo title deben ser azules */
+h1[title] {
+    color: blue;
+}
+
+/* 6. Enlaces en listas ordenadas: azul si no son visitados, violeta si ya lo fueron, sin subrayado */
+ol a:link {
+    color: blue;
+    text-decoration: none;
+}
+ol a:visited {
+    color: violet;
+    text-decoration: none;
+}

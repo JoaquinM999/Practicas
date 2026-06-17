@@ -1,0 +1,41 @@
+Ejercitación 1 - Cuestionario Introductorio a CSS
+
+1. ¿Qué es CSS y para qué se usa?
+Qué es: Significa Cascading Style Sheets (Hojas de Estilo en Cascada). 
+Uso: Es un lenguaje de diseño gráfico utilizado para definir y crear la presentación (aspecto visual, colores, tipografía, disposición) de un documento estructurado en HTML o XML. Su propósito principal es separar el contenido de la presentación.
+
+2. ¿Cómo funcionan las reglas de CSS?
+CSS funciona mediante un conjunto de reglas. Cada regla tiene:
+1. Un Selector: Apunta al elemento HTML que se quiere modificar.
+2. Un Bloque de declaración (entre `{ }`): Contiene una o más declaraciones separadas por puntos y comas. Cada declaración incluye una propiedad y un valor separados por dos puntos (ej: `color: red;`).
+
+3. ¿Cuáles son las tres formas de dar estilo a un documento?
+1. Estilo en línea (Inline): Usando el atributo `style="..."` directamente sobre la etiqueta HTML.
+2. Estilo interno (Embedded/Internal): Usando la etiqueta `<style>` dentro de la sección `<head>`.
+3. Estilo externo (External): Creando un archivo independiente `.css` y vinculándolo mediante la etiqueta `<link rel="stylesheet" href="archivo.css">` en el `<head>`.
+
+4. ¿Cuáles son los tipos de selectores más utilizados? Ejemplos: Selector de etiqueta/tipo: Selecciona todos los elementos con ese nombre.
+p { color: blue; }
+Selector de clase: Selecciona elementos con un atributo class específico (lleva un punto inicial):
+destacado { font-weight: bold; }
+Selector de ID: Selecciona un único elemento único mediante su atributo id (lleva un numeral inicial):
+#menu-principal { background: black; }
+Selector Universal: Aplica a absolutamente todos los elementos:
+* { margin: 0; }
+
+5. ¿Qué es una pseudo-clase? Cuáles son las más utilizadas en vínculos?
+Una pseudo-clase se emplea para definir el estilo de un elemento bajo un estado especial o interactivo. Para los hipervínculos (<a>), las más utilizadas son:
+:link - Enlace no visitado.
+:visited - Enlace ya visitado.
+:hover - Cuando el usuario pasa el puntero del mouse sobre el enlace.
+:active - En el preciso instante en que se hace clic sobre el enlace.
+
+6. ¿Qué es la herencia?
+La herencia es el mecanismo por el cual ciertas propiedades de CSS se transmiten de un elemento padre a sus elementos hijos (por ejemplo, si aplicas font-family o color al <body>, los párrafos y listas internas lo adoptarán automáticamente a menos que se especifique lo contrario).
+
+7. ¿En qué consiste el proceso denominado cascada?
+Consiste en el algoritmo que utiliza el navegador para resolver conflictos cuando varias reglas CSS se aplican al mismo elemento HTML. Evalúa tres factores en orden de importancia:
+1) Origen de la regla: (Hoja del usuario, del autor o del navegador).
+2) Especificidad: Los selectores más específicos (como un ID) ganan sobre los genéricos (como una etiqueta).
+3) Orden de aparición: Si la especificidad es idéntica, la última regla leída de arriba hacia abajo sobreescribe a las anteriores.
+

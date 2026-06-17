@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Ejercitacion 4 - UTN FRRO</title>
+</head>
+<body>
+
+    <a href="http://www.frro.utn.edu.ar" target="_blank">
+        <img src="logo_utn.jpg" alt="UTN-FRRO" width="200">
+    </a>
+
+    <hr> <p><b>AÑO 2008</b></p>
+
+    <h1>Exámenes</h1> <table border = "1" width="400">
+        <tr>
+            <td>Fecha: 08/06/2026</td> <td>Aprobados: 24/30</td>
+        </tr>
+    </table>
+
+    <ol>
+        <li><a href="#enunciado">Enunciado</a></li>
+        <li><a href="resolucion.html" target="_blank">Resolución</a></li>
+    </ol>
+
+    <p>Puede realizar consultas completando el siguiente formulario:</p>
+
+    <form action="mailto:xax.com" method="post">
+        <label for="email">e-mail:</label>
+        <input type="text" id="email" name="email"><br><br>
+
+        <label for="consulta">consulta:</label><br>
+        <textarea id="consulta" name="consulta" rows="4" cols="30"></textarea><br><br>
+
+        <input type="submit" value="ENVIAR">
+        <input type="reset" value="BORRAR">
+    </form>
+
+    <hr>
+
+    <h2 id="enunciado">Enunciado del examen</h2> <p>Ejercicio 1: Se solicita armar una estructura semántica basada en los requerimientos del cliente utilizando los estándares de la época.</p>
+    <p>Ejercicio 2: Analizar los comportamientos de envío de formularios por protocolo mailto.</p>
+
+    <p>Para más información dirigirse a <a href="mailto:contacto@xx.com">contacto@xx.com</a></p>
+
+</body>
+</html>

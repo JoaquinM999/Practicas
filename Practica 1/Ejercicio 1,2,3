@@ -1,0 +1,60 @@
+<!-- 
+# Práctica 1: HTML - Resolución Teórica
+
+## Ejercitación 1: Cuestionario
+1. ¿Qué es HTML, cuándo fue creado, cuáles fueron las distintas versiones y cuál es la última?
+HTML es el lenguaje de marcado estándar para la creación de páginas web. Fue creado por Tim Berners-Lee en 1991. Sus versiones principales han sido: HTML (1991), HTML 2.0 (1995), HTML 3.2 (1997), HTML 4.01 (1999), XHTML (2000) y HTML5 (publicado en 2014, siendo el estándar actual).
+
+2. ¿Cuáles son los principios básicos que el W3C recomienda seguir para la creación de documentos con HTML?
+El W3C recomienda separar estrictamente la estructura y el contenido (HTML) de la presentación visual (CSS) y del comportamiento (JavaScript). También promueve la accesibilidad web, la semántica estructurada y la internacionalización del código.
+
+3. En las Especificaciones de HTML, ¿cuándo un elemento o atributo se considera desaprobado? ¿y obsoleto?
+Un elemento es desaprobado cuando su uso ya no se recomienda porque existe una alternativa mejor, pero los navegadores modernos aún lo interpretan por compatibilidad hacia atrás. Un elemento es obsoleto cuando ya no forma parte del estándar oficial y no hay garantías de que los navegadores lo sigan renderizando.
+
+4. ¿Qué es el DTD y cuáles son los posibles DTDs contemplados en la especificación de HTML 4.01?
+El DTD es una declaración al inicio del documento que le indica al navegador qué conjunto de reglas y etiquetas HTML se utilizarán. 
+En HTML existían tres:
+ Strict: No permite elementos de presentación ni marcos.
+ Transitional: Permite elementos de presentación (ideal en aquella época para la transición a CSS).
+ Frameset: Idéntico al Transitional, pero permite el uso de marcos (`<frameset>`).
+
+5. ¿Qué son los metadatos y cómo se especifican en HTML?
+Son datos sobre los datos del documento que contiene información oculta al usuario pero útil para el navegador y buscadores, como palabras clave, autor o codificación de caracteres. Se especifican dentro de la sección `<head>` utilizando la etiqueta `<meta>`.
+
+
+-->
+<!--
+
+## Ejercitación 2: Análisis de código
+2.a)Es un comentario HTML. Se puede colocar en cualquier sección del documento y el navegador no lo muestra por pantalla. No posee atributos.
+2.b)`<div id="bloquel">...</div>`: Es una etiqueta de bloque semántica en la sección `<body>`. Utiliza el atributo `id` como identificador unico con el valor "bloquel".
+2.c) `<img src="" alt="..." id="..." />`: Elemento vacío en el `<body>` para mostrar imágenes. El atributo `src` es obligatorio para la ruta, al igual que `alt` (texto alternativo). `width` y `height` definen dimensiones.
+2.d) Etiquetas `<meta>`: Se ubican en el `<head>`. La primera declara palabras clave para buscadores usando los atributos `name` y `content`. La segunda simula una respuesta HTTP para la expiración de la página con `http-equiv`.
+2.e) Enlace `<a>`: Etiqueta en el `<body>` para crear hipervínculos. `href` es obligatorio e indica la URL de destino. `type`, `hreflang`, `charset` y `rel` añaden información semántica opcional sobre el destino.
+2.f) Estructura `<table>`: En el `<body>`, crea una tabla con atributos de ancho y resumen. Contiene un `<caption>` (título), filas `<tr>` y celdas de encabezado `<th>` que usan el atributo `scope` para indicar si lideran una fila ("row") o columna ("col").
+
+--->
+
+<!--
+Ejercitación 3: Diferencias entre segmentos
+3.a (Enlaces): El primero abre en la misma ventana. El segundo abre una nueva pestaña/ventana gracias a `target="_blank"`. El tercero agrega metadatos al enlace. El cuarto recarga la vista actual (`href="#"`). Los dos últimos forman un sistema de "ancla": uno define el vínculo (`#arriba`) y el otro marca el destino en la página con `name="arriba"`.
+3.b (Imágenes): En el primero, la imagen es estática y el enlace es el texto. En el segundo, la imagen hace de botón/enlace. En el tercero, tanto imagen como texto son clickeables bajo la misma etiqueta `<a>`. En el cuarto, la imagen y el texto son dos enlaces separados e independientes.
+3.c (Listas): El primero es una lista desordenada (`<ul>`) con viñetas. El segundo es una lista ordenada (`<ol>`) con números. El tercero es `<ol>` pero salta la numeración forzando un `value="2"` en un ítem. El cuarto es texto plano simulando una lista con etiquetas `<br />` dentro de un `<blockquote>`.
+3.d (Tablas): El primero usa correctamente `<th>` para encabezados (centrados y en negrita automáticamente). El segundo usa `<td>` e inserta etiquetas de formato `<div>` y `<strong>` para simular visualmente el encabezado.
+3.e (Títulos de Tabla): El código izquierdo usa la etiqueta semántica correcta `<caption>`. El derecho simula un título combinando tres columnas de la primera fila usando `<td colspan="3">`.
+3.f (Fusión de Celdas): El izquierdo fusiona dos columnas en una sola celda usando `colspan="2"`. El derecho fusiona dos filas verticalmente usando `rowspan="2"`.
+3.g (Atributos de Tabla): El derecho añade explícitamente `cellpadding="0" cellspacing="0"` para eliminar el espacio y margen por defecto entre las celdas y sus bordes.
+3.h (Formularios): El `form1` usa `method="post"` y valores predefinidos. El `form2` usa `method="get"` (datos visibles en URL) y asocia las etiquetas con `<label>`. El `form3` envía el formulario vía cliente de correo con `action="mailto:..."`, `enctype="text/plain"` y un botón `reset`.
+3.i (Botones): El primero usa `<button>` que permite incluir contenido multimedia dentro (una imagen y texto). El segundo usa `<input type="button">` que solo permite texto plano mediante el atributo `value`.
+3.j (Radio Buttons): En el primero funcionan correctamente de forma excluyente porque comparten el mismo atributo `name="opcion"`. En el segundo, al tener distinto `name`, se pueden seleccionar ambos a la vez, rompiendo la lógica del botón de radio.
+3.k (Listas desplegables): El primero es un `<select>` estándar de elección única. El segundo usa `multiple="multiple"` y su atributo `name` tiene corchetes (`lista[]`), permitiendo al usuario seleccionar varios elementos a la vez.
+-->
+
+
+
+
+
+
+
+
+
